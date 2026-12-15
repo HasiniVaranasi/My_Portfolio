@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hasini's personal portfolio - Computer Science Engineering student.">
+  <title>Hasini | CSE Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">H<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Switch theme">
+        <span id="themeIcon">☾</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME / HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE ENGINEERING STUDENT</p>
+          <h1>Hi, I'm <span class="gradient-text">Hasini</span>.<br> I build my future<br> one line at a time.</h1>
+          <p class="hero-description">A curious CSE student passionate about programming, problem-solving, software development, and learning new technologies.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View My Projects <span>↗</span></a>
+            <a class="button button-secondary" href="#contact">Contact Me</a>
+          </div>
+          <div class="social-links" aria-label="Social links">
+            <!-- Replace # with your actual profile URLs -->
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+            <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">⌘</a>
+            <a href="mailto:your.email@example.com" aria-label="Email">✉</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="profile-card">
+            <div class="profile-placeholder">
+              <span class="profile-initial">H</span>
+              <span class="image-hint">Add your photo here</span>
+            </div>
+            <div class="profile-caption">
+              <div><strong>Hasini</strong><span>CSE Student · Aspiring Developer</span></div>
+              <span class="sparkle">✦</span>
+            </div>
+          </div>
+          <div class="floating-tag tag-code"><span> &lt;/&gt; </span> Learning by building</div>
+          <div class="floating-tag tag-location">📍 Andhra Pradesh, India</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section section-light" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">GET TO KNOW ME</p>
+          <h2>About <span class="gradient-text">Me</span></h2>
+          <p>A little introduction, my learning journey, and what motivates me.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-note reveal">
+            <div class="note-mark">“</div>
+            <h3>Learning today.<br><span class="gradient-text">Building tomorrow.</span></h3>
+            <p>I enjoy turning concepts into practical solutions and improving through consistent learning.</p>
+            <div class="note-line"></div>
+            <span class="note-small">MY MINDSET</span>
+          </div>
+          <div class="about-content reveal">
+            <h3>Hello! I'm Hasini</h3>
+            <p>I'm a second-year Bachelor of Technology student in Computer Science and Engineering at Rajiv Gandhi University of Knowledge Technologies (RGUKT), Srikakulam.</p>
+            <p>I'm interested in programming, software development, data structures, and problem-solving. I enjoy exploring new technologies and strengthening my fundamentals through practice.</p>
+            <p>My goal is to grow into a skilled software professional, contribute to meaningful projects, and gain practical experience through internships.</p>
+            <div class="education-card">
+              <div class="education-icon">⌂</div>
+              <div>
+                <span class="card-label">EDUCATION</span>
+                <h4>B.Tech — Computer Science & Engineering</h4>
+                <p>RGUKT Srikakulam · 2nd Year</p>
+              </div>
+              <span class="education-date">Present</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">WHAT I'M LEARNING</p>
+          <h2>My <span class="gradient-text">Skills</span></h2>
+          <p>Technologies and concepts I'm learning and practising. Skill indicators are editable estimates.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-heading"><span class="skill-icon purple">⌘</span><h3>Programming Languages</h3></div>
+            <div class="skill-row"><div><span>C</span><span>Learning</span></div><div class="skill-track"><i style="--level:55%"></i></div></div>
+            <div class="skill-row"><div><span>C++</span><span>Learning</span></div><div class="skill-track"><i style="--level:45%"></i></div></div>
+            <div class="skill-row"><div><span>Java</span><span>Practising</span></div><div class="skill-track"><i style="--level:65%"></i></div></div>
+            <div class="skill-row"><div><span>Python</span><span>Learning</span></div><div class="skill-track"><i style="--level:45%"></i></div></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-heading"><span class="skill-icon pink">✧</span><h3>Web Technologies</h3></div>
+            <div class="skill-row"><div><span>HTML</span><span>Learning</span></div><div class="skill-track"><i style="--level:65%"></i></div></div>
+            <div class="skill-row"><div><span>CSS</span><span>Learning</span></div><div class="skill-track"><i style="--level:55%"></i></div></div>
+            <div class="skill-row"><div><span>JavaScript</span><span>Exploring</span></div><div class="skill-track"><i style="--level:30%"></i></div></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-heading"><span class="skill-icon blue">▦</span><h3>Core CS Subjects</h3></div>
+            <div class="skill-tags"><span>Data Structures</span><span>DAA</span><span>DBMS</span><span>OOP</span></div>
+            <p class="skill-footnote">Building strong fundamentals through coursework, exercises, and coding practice.</p>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card-heading"><span class="skill-icon green">⚙</span><h3>Tools</h3></div>
+            <div class="tool-list"><span>VS Code</span><span>Git</span><span>GitHub</span></div>
+            <p class="skill-footnote">Tools for writing, managing, and sharing code.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section-light" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">THINGS I'VE WORKED ON</p>
+          <h2>Featured <span class="gradient-text">Projects</span></h2>
+          <p>Some sample cards are included below. Replace them with your own completed work.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-art art-one"><span class="project-art-icon">▤</span><span class="art-label">01 / WEB</span></div>
+            <div class="project-info">
+              <div class="project-topline"><span class="project-type">WEB DEVELOPMENT</span><span class="project-arrow">↗</span></div>
+              <h3>Personal Portfolio</h3>
+              <p>A responsive website to introduce myself, present my skills, and share my work.</p>
+              <div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-links"><a href="#" class="placeholder-link">GitHub ↗</a><a href="#" class="placeholder-link">Live Demo ↗</a></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art art-two"><span class="project-art-icon">⌘</span><span class="art-label">02 / JAVA</span></div>
+            <div class="project-info">
+              <div class="project-topline"><span class="project-type">PROGRAMMING</span><span class="project-arrow">↗</span></div>
+              <h3>Java Mini Project</h3>
+              <p>Replace this sample with a Java application and explain the problem it solves.</p>
+              <div class="tech-list"><span>Java</span><span>OOP</span></div>
+              <div class="project-links"><a href="#" class="placeholder-link">GitHub ↗</a><a href="#" class="placeholder-link">Live Demo ↗</a></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art art-three"><span class="project-art-icon">⌁</span><span class="art-label">03 / PYTHON</span></div>
+            <div class="project-info">
+              <div class="project-topline"><span class="project-type">PYTHON</span><span class="project-arrow">↗</span></div>
+              <h3>Python Practice Project</h3>
+              <p>Replace this sample with a Python project, its key features, and what you learned.</p>
+              <div class="tech-list"><span>Python</span><span>Problem Solving</span></div>
+              <div class="project-links"><a href="#" class="placeholder-link">GitHub ↗</a><a href="#" class="placeholder-link">Live Demo ↗</a></div>
+            </div>
+          </article>
+        </div>
+        <p class="project-reminder">Tip: Update each project's title, description, technologies, and links in <code>index.html</code>.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Get In <span class="gradient-text">Touch</span></h2>
+          <p>Have an opportunity, idea, or just want to say hello? Send me a message.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <h3>Let's create<br>something <span class="gradient-text">meaningful.</span></h3>
+            <p>I'm open to learning opportunities, collaborations, and software development internships.</p>
+            <a class="contact-detail" href="mailto:your.email@example.com"><span class="detail-icon">✉</span><span><small>EMAIL ME</small><strong>your.email@example.com</strong></span></a>
+            <a class="contact-detail" href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span class="detail-icon">in</span><span><small>CONNECT ON LINKEDIN</small><strong>LinkedIn Profile ↗</strong></span></a>
+            <a class="contact-detail" href="https://github.com/" target="_blank" rel="noreferrer"><span class="detail-icon">⌘</span><span><small>EXPLORE MY CODE</small><strong>GitHub Profile ↗</strong></span></a>
+          </div>
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-row">
+              <label for="name">Full Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required minlength="2">
+            </div>
+            <div class="form-row">
+              <label for="email">Email Address</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-row">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" placeholder="What is this about?" required>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message..." required minlength="10"></textarea>
+            </div>
+            <button class="button button-primary submit-button" type="submit">Send Message <span>↗</span></button>
+            <p class="form-note" id="formNote" aria-live="polite">This form opens your email app to send the message. It does not store submissions.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#home">H<span>.</span></a>
+      <p>Designed & built with curiosity by Hasini.</p>
+      <a href="#home" class="back-top">BACK TO TOP ↑</a>
+      <span class="copyright">© <span id="year"></span> Hasini. All rights reserved.</span>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
